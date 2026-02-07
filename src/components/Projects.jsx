@@ -1,51 +1,32 @@
 import { div, line, section, title } from 'framer-motion/client'
 import React from 'react'
 import {FaExternalLinkAlt, FaGithub} from 'react-icons/fa'
-import project1 from '../assets/project1.png'
+
 import project2 from '../assets/project2.png'
 import project3 from '../assets/project3.png'
 import project4 from '../assets/project4.png'
-import project5 from '../assets/project5.png'
-import project6 from '../assets/project6.png'
 const Projects = ({darkMode}) => {
   const projects = [
-    {id:1,
-      title:' E-Commerce Platform',
-      desc:'Lorem ipsum sit amet consrctetur adipisicing elt',
-      image:project1,
-      tags:['React' ,'Node.js' , 'MongoDB']
+  
+     {id:1,
+      title:'Mango Fortune',
+      desc:'Mango Fortune is an AI based image analysis system that detects mangoes from uploaded images verifies fruit presence and identifies two diseases anthracnose and sap burn for smart agriculture support quality improvement',
+      image:project2,
+      tags:['React' ,'Python']
     },
      {id:2,
-      title:'Fitness Tracker App',
-      desc:'Lorem ipsum sit amet consrctetur adipisicing elt',
-      image:project2,
-      tags:['React Native' ,'Firebase']
-    },
-     {id:3,
-      title:'Content Generator',
-      desc:'Lorem ipsum sit amet consrctetur adipisicing elt',
+      title:'Crave Mart',
+      desc:'Crave Mart is a web based ecommerce platform for grocery shopping including fruits vegetables dairy items and daily essentials offering users easy product browsing cart management and convenient online order placement experience',
       image:project3,
-      tags:['Python' , 'OpenAI']
+      tags:['React' , 'Node.js']
      },
-     {id:4,
-      title:'Dashboard',
-      desc:'Lorem ipsum sit amet consrctetur adipisicing elt',
+     {id:3,
+      title:'Restaurant App',
+      desc:'Restaurant App is a mobile and web application for ordering food allowing users to browse menus place orders track deliveries and enjoy fast navigation smooth checkout and efficient order management',
       image:project4,
-      tags:['Vue.js' , 'Chart.js']
+      tags:['React' , 'Node.js']
      },
-       {id:5,
-      title:'Task Management',
-      desc:'Lorem ipsum sit amet consrctetur adipisicing elt',
-      image:project5,
-      tags:['Laravel' , 'Vue.js']
-     },
-
-      {id:6,
-      title:'Lorem ipsum sit',
-      desc:'Lorem ipsum sit amet consrctetur adipisicing elt',
-      image:project6,
-      tags:['Next.js' , 'Three.js']
-     },
+       
 
   ]
   return (
@@ -110,18 +91,18 @@ style={{
     
     
     >
-<div className='h-36 overflow-hidden rounded-t-xl'>
+<div className='h-46 overflow-hidden rounded-t-xl'>
 <img src={project.image} alt={project.title}
 
-className='w-full h-full object-cover group-hover:scale-110 transition-transform duraton-500'/>
+className='w-full h-full group-hover:scale-110 transition-transform duraton-500'/>
 
 
 </div>
 
 <div className='p-4'>
   <h3 className='text-lg font-bold mb-2'
-  sryle={{
-    color: darkMode  ? 'white' : '#f12937'
+  style={{
+    color: darkMode  ? '#d1d5db' : '#f12937'
   }}
   
   >
@@ -133,7 +114,7 @@ className='w-full h-full object-cover group-hover:scale-110 transition-transform
 
   <p className='text-sm mb-3'
   style={{
-    color: darkMode ? '#d1dd5db' : '#6b7280'
+    color: darkMode ? '#d1d5db' : '#6b7280'
   }}
   
   >

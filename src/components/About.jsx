@@ -15,7 +15,7 @@ const About = ({ darkMode }) => {
               <img
                 src={aboutImg}
                 alt="Asad - Frontend Developer"
-                className="w-[22rem] h-[22rem] sm:w-80 sm:h-80 lg:w-[36rem] lg:h-[36rem] object-cover rounded-2xl  transform hover:scale-105 transition-transform duration-500"
+                className="w-[22rem] h-[22rem] sm:w-80 sm:h-80 lg:w-[36rem] lg:h-[34rem] object-cover rounded-2xl  transform hover:scale-105 transition-transform duration-500"
                 data-aos="zoom-in"
                 data-aos-delay="200"
               />

@@ -61,9 +61,13 @@ const Contacts = ({darkMode}) => {
       
       data-aos='fade-right'>
 
-        <img src={hero} alt="Contact"
-        className='w-full max-w-xs sm:max-w-sm lg:max-w-md h-auto object-contain '
-        />
+       <div className="flex justify-center lg:justify-start">
+  <img
+    src={hero}
+    alt="Contact"
+    className="w-full max-w-xs sm:max-w-sm lg:max-w-md h-auto object-contain"
+  />
+</div>
 
          <form
       

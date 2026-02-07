@@ -68,14 +68,7 @@ const Footer = ({darkMode}) => {
                     <FaLinkedin/>
                     
                     </a> 
-                       <a href='#'
-                className='w-10 h-10 rounded-full flex items-center justify-center
-                bg-[#374151] dark:bg-[#e3f4f6]
-                text-[#374151] dark:text-white bg-[#373151] dark:bg-[#f3f4f6]
-                text-white dark:text-[#374151] '>
-                    <FaGithub/>
-                    
-                    </a> 
+                      
 
 
 
