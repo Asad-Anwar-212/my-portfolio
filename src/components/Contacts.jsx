@@ -1,7 +1,34 @@
 import { section } from 'framer-motion/client'
-import React from 'react'
+
+import emailjs from '@emailjs/browser';
+
+import { useRef } from 'react';
+
 import hero from '../assets/hero.png'
 const Contacts = ({darkMode}) => {
+   const form = useRef();
+
+  const sendEmail = (e) => {
+  e.preventDefault();
+
+  emailjs
+    .sendForm(
+      'service_pz4h9bn',
+      'template_heo01ut',
+      form.current,
+      'TPPto4-4LQ_zu7sUP'  // ← PASTE YOUR REAL KEY HERE FROM DASHBOARD
+    )
+    .then((response) => {
+      console.log('SUCCESS!', response.status, response.text);
+      alert('Message sent successfully 🚀');
+      e.target.reset();
+    })
+    .catch((err) => {
+      console.error('EmailJS Error:', err);
+      console.error('Full error object:', err.text || err);  // This often shows "The user_id parameter is invalid" or similar
+      alert(`Something went wrong ❌\nCheck browser console (F12) for details`);
+    });
+};
   return (
     <section
     id='contact'
@@ -70,6 +97,8 @@ const Contacts = ({darkMode}) => {
 </div>
 
          <form
+          ref={form}
+  onSubmit={sendEmail}
       
       style={{
         background:darkMode ? 'linear-gradient(to right , #1f2937 , #111827)'
@@ -84,6 +113,7 @@ const Contacts = ({darkMode}) => {
           <input
           type='text'
           placeholder='First Name'
+           name="first_name"
           style={{
             backgroundColor: darkMode ? '#374151' : '#faede3',
              borderColor: darkMode ? '#4b5563' : '#d1d5db',
@@ -99,6 +129,7 @@ const Contacts = ({darkMode}) => {
            <input
           type='text'
           placeholder='Last Name'
+          name="last_name" 
           style={{
             backgroundColor: darkMode ? '#374151' : '#faede3',
              borderColor: darkMode ? '#4b5563' : '#d1d5db',
@@ -119,6 +150,7 @@ const Contacts = ({darkMode}) => {
          <input
           type='email'
           placeholder='Email Address'
+          name="email" 
           style={{
             backgroundColor: darkMode ? '#374151' : '#faede3',
              borderColor: darkMode ? '#4b5563' : '#d1d5db',
@@ -135,6 +167,7 @@ const Contacts = ({darkMode}) => {
              <input
           type='tel'
           placeholder='Phone Number'
+          name="phone"
           style={{
             backgroundColor: darkMode ? '#374151' : '#faede3',
              borderColor: darkMode ? '#4b5563' : '#d1d5db',
@@ -150,6 +183,7 @@ const Contacts = ({darkMode}) => {
            <textarea
            rows='4'
           placeholder='Your Message'
+          name="message" 
           style={{
             backgroundColor: darkMode ? '#374151' : '#faede3',
              borderColor: darkMode ? '#4b5563' : '#d1d5db',

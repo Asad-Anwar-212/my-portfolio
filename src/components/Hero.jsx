@@ -9,9 +9,9 @@ import CV from '../assets/cv.pdf'
 
 const Hero = ({ darkMode }) => {
   const socialIcons = [
-    { icon: instagram, link: "https://www.instagram.com/yourprofile" },
-    { icon: linkedin, link: "https://www.linkedin.com/in/yourprofile" },
-    { icon: github, link: "https://github.com/yourprofile" },
+    { icon: instagram, link: "https://www.instagram.com/aa120904?igsh=MTFvc3k0cXlheTh3NQ==" },
+    { icon: linkedin, link: "https://www.linkedin.com/in/asad-anwar-306060235?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" },
+    { icon: github, link: "https://github.com/Asad-Anwar-212" },
   ];
 
   const darkTheme = {

@@ -8,8 +8,8 @@ const Navbar = ({darkMode ,   toggleDarkMode}) => {
     const navItems = [
         { name: 'Home', link: '#home' },
         { name: 'About', link: '#about' },
-        { name: 'Projects', link: '#projects' },
         { name: 'Skills', link: '#skills' },
+        { name: 'Projects', link: '#projects' },
         { name: 'Contact', link: '#contact' }
     ];
     const ligthstColor = {
@@ -54,7 +54,7 @@ const Navbar = ({darkMode ,   toggleDarkMode}) => {
                         href='/'
                         whileHover={{ scale: 1.05 }}
                         className='flex items-center space-x-2 '>
-                        <span className={`text-xl font-bold ${colors.textPrimary}`}>Portfoilo</span>
+                        <span className={`text-xl font-bold ${colors.textPrimary}`}>Portfolio</span>
                         <span className='text-orange-500'>.</span>
                     </motion.a>
 

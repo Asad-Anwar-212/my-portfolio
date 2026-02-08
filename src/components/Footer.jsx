@@ -52,7 +52,7 @@ const Footer = ({darkMode}) => {
 
            </div>
             <div className='flex gap-4'>
-                <a href='#'
+                <a href='https://www.linkedin.com/in/asad-anwar-306060235?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app'
                 className='w-10 h-10 rounded-full flex items-center justify-center
                 bg-[#374151] dark:bg-[#e3f4f6]
                 text-[#374151] dark:text-white bg-[#373151] dark:bg-[#f3f4f6]
@@ -60,7 +60,7 @@ const Footer = ({darkMode}) => {
                     <FaGithub/>
                     
                     </a> 
-                       <a href='#'
+                       <a href='https://github.com/Asad-Anwar-212'
                 className='w-10 h-10 rounded-full flex items-center justify-center
                 bg-[#374151] dark:bg-[#e3f4f6]
                 text-[#374151] dark:text-white bg-[#373151] dark:bg-[#f3f4f6]
